@@ -4,8 +4,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# Connecting to database
-
 def get_connection():
     user = os.getenv("DB_USER")
     password = os.getenv("DB_PASSWORD")
